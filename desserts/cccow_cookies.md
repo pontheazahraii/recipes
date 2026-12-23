@@ -9,7 +9,7 @@ Yields 32 cookies
 - ¾ cup unsalted butter
 - ¾ cup raw sugar
 - 2 eggs
-- 1 tbsp vanilla extract
+- 2 tsp vanilla extract
 - 1 cup all-purpose flour
 - ¾ cup rolled oats
 - ¾ tsp baking soda
