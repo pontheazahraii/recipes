@@ -1,37 +1,65 @@
-# Chocolate Chip Caramel Oat Walnut Cookies
+# Chocolate Chip Oatmeal Cookies
 
 Post by [Ponthea Zahraii](https://github.com/pontheazahraii)
 
 Yields 32 cookies
 
-## Ingredients
+## Recipe
 
-- ¾ cup unsalted butter
-- ¾ cup raw sugar
-- 2 eggs
-- 2 tsp vanilla extract
-- 1 cup all-purpose flour
-- ¾ cup rolled oats
-- ¾ tsp baking soda
-- ¾ tsp kosher salt
-- ½ cup semi-sweet chocolate chips
-- ½ cup caramel chips
-- ½ cup walnuts
-
-## Instructions
-
-1. Brown the butter over medium heat, stirring constantly until the butter begins to foam and turns a golden brown, emitting a nutty aroma. Make sure to only brown the butter slightly. Take butter off the heat and allow it to cool.
-2. In a small mixing bowl, combine the cooled brown butter and raw sugar and beat until mixed together. Add in the eggs and vanilla extract and continue mixing.
-3. In a separate large bowl, mix together the flour, oats, salt, and baking soda. Slowly add in the wet ingredients and mix. Once combined add in the chocolate, caramel, and walnuts. Mix until fully incorporated making sure not to overmix.
-4. Refrigerate the cookie dough for at least 30 minutes or overnight.
-5. When ready to bake, preheat the oven to 350°F and line a cookie sheet with parchment paper. Round the dough into ping pong sized balls and place them 2 inches apart on the sheet. Bake for 11-13 minutes, or until only the edges are golden brown.
-6. Allow to cool down before eating!
+<table>
+  <tr>
+    <td>¾ cup unsalted butter</td>
+    <td>Brown butter over medium heat, stirring until golden and nutty; cool.</td>
+    <td rowspan="2">Beat cooled butter and sugar together.</td>
+    <td rowspan="4">Mix in eggs and vanilla until combined.</td>
+    <td rowspan="8">Gradually fold wet ingredients into dry.</td>
+    <td rowspan="9">Fold in mix-ins; do not overmix.</td>
+    <td rowspan="9">Chill for 30 minutes to overnight.</td>
+    <td rowspan="9">
+      Preheat oven to 350°F and line a baking sheet with parchment paper.
+      <br><br>
+      Roll into ping-pong-sized balls and place 2 inches apart.
+      <br><br>
+      Bake for 11–13 minutes until edges are golden and centers are soft. Allow to cool.
+    </td>
+  </tr>
+  <tr>
+    <td>¾ cup raw sugar</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2 eggs</td>
+    <td colspan="2" rowspan="2"></td>
+  </tr>
+  <tr>
+    <td>1 tbsp vanilla extract</td>
+  </tr>
+  <tr>
+    <td>1 cup all-purpose flour</td>
+    <td colspan="2" rowspan="4"></td>
+    <td rowspan="4">Combine flour, oats, baking soda, and salt in a separate bowl.</td>
+  </tr>
+  <tr>
+    <td>¾ cup rolled oats</td>
+  </tr>
+  <tr>
+    <td>¾ tsp baking soda</td>
+  </tr>
+  <tr>
+    <td>¾ tsp kosher salt</td>
+  </tr>
+  <tr>
+    <td>1½ cups mix-ins of choice</td>
+    <td colspan="4"></td>
+  </tr>
+</table>
 
 ## Notes
 
-- You can roll the cookie dough into balls and put them in a freezer bag to store in the freezer for two months for the best quality. The pre-rolled balls can then be thawed and baked in the oven like in the recipe.
-- To ensure the cookies are not over baked, remove them from the oven when the edges are golden brown and the middle is soft and gooey.
-- If the butter is not cooled and added to the mixture, it will cook the eggs, to avoid that the butter must be cooled before adding.
+- Mix-in options include semi-sweet chocolate chips, dark chocolate, white chocolate, caramel chips, walnuts, and unsweetened coconut flakes. Maintain a combined total of 1½ cups.
+- Freeze pre-portioned dough balls for up to two months for best quality. Thaw before baking.
+- Remove cookies from the oven when the edges are golden brown and the centers are soft to avoid overbaking.
+- Allow the browned butter to cool before incorporating the eggs.
 
 ## Credits
 
