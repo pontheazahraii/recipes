@@ -6,8 +6,8 @@ Yields 32 cookies
 
 ## Ingredients
 
-- ¾ cup salted butter
-- 1 cup raw sugar
+- ¾ cup unsalted butter
+- ¾ cup raw sugar
 - 2 eggs
 - 1 tbsp vanilla extract
 - 1 cup all-purpose flour
